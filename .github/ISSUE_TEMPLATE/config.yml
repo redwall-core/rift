@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support Bot (@RiftClientBot)
+    url: https://t.me/RiftClientBot
+    about: Direct support and tester feedback via Telegram / Поддержка и обратная связь в Telegram
+  - name: Provider & Panel Docs
+    url: https://rift.redwall.run/docs
+    about: Subscription formats, RIFT1/RSK1 keys, and panel integration / Документация для провайдеров и панелей
+  - name: Website & Contact Form
+    url: https://rift.redwall.run/#contact
+    about: Official Rift website and private contact form / Официальный сайт и форма обратной связи
