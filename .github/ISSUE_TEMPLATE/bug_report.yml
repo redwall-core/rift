@@ -1,0 +1,70 @@
+name: Bug Report / Сообщить об ошибке
+description: Report a bug or unexpected behavior in Rift / Сообщить о проблеме в работе Rift
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Rift version / Версия Rift
+      description: Version shown in the top-left titlebar / Версия в левом верхнем углу окна
+      value: "1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install_type
+    attributes:
+      label: Install type / Тип установки
+      options:
+        - Installer (.exe)
+        - Portable (.zip)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os_version
+    attributes:
+      label: Windows version / Версия Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode / Режим
+      options:
+        - Proxy
+        - TUN (RiftTUN)
+        - Both
+        - Rules / Flows / Map / UI
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Steps to Reproduce / Описание и шаги воспроизведения
+      description: What happened, what you expected, and how to reproduce it / Что произошло, что ожидалось и как повторить
+      placeholder: |
+        1. Open Rift and connect in ...
+        2. Switch to ...
+        3. Observed result: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostic Report / Logs / Отчёт диагностики и логи
+      description: >-
+        Use the "Diagnostic Report" button on the Logs tab.
+        Never post personal subscription URLs, server IPs, or RSK1 keys.
+        Используйте кнопку «Отчёт диагностики» на вкладке Логи — не публикуйте свои ссылки подписок и ключи RSK1.
+      render: text
+    validations:
+      required: false

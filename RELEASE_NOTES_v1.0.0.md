@@ -1,21 +1,21 @@
 # Rift v1.0.0 (Windows x64)
 
-Первый публичный релиз **Rift** — лёгкого нативного прокси-клиента для Windows 10 / 11 (x64) на базе ядер **Xray** и **xwall**.
+First public release of **Rift** — a lightweight native proxy client for Windows 10 and Windows 11 (x64) powered by **Xray** and **xwall**.
 
-## Основные возможности
+## Highlights
 
-- Поддержка протоколов `VLESS` (`REALITY`, `XHTTP`, `XDRIVE`), `VMess` (`HTTPUpgrade`, `WS`), `Trojan`, `Shadowsocks`, `Hysteria2`, `WireGuard`, а также `xwall` (`H2`, `XMINE`, `XDrop`).
-- Режимы перехвата **Прокси**, **TUN** (через службу `RiftTunService` с автоматическим откатом DNS и маршрутов) и **Вместе**.
-- Одиночный и групповой режимы (`proxy-groups`), 3-слойный редактор правил маршрутизации и DNS, визуальные **Потоки приложений** (drag-and-drop запущенных приложений Windows по туннелям и группам).
-- Импорт URI, Base64, Xray JSON, Clash/Mihomo YAML, `x-rift-config`, `RIFT1` Sealed Envelope и компактных ключей `RSK1`.
-- Встроенная диагностика: двойной пинг, тест скорости, проверка 12 сервисов, монитор соединений, **статистика трафика по приложениям** (VPN vs Direct), **офлайн-карта маршрутов с физикой пинга и трассировкой (`tracert`)** и Экономный режим с выгрузкой UI в трее.
+- **Dual-Core Protocols:** `VLESS` (`REALITY`, `XHTTP`, `XDRIVE`), `VMess` (`HTTPUpgrade`, `WS`), `Trojan`, `Shadowsocks`, `Hysteria2`, `WireGuard`, plus `xwall` (`H2`, `XMINE`, `XDrop`).
+- **Interception & Routing:** System Proxy, `TUN` (via isolated `RiftTunService` with crash-safe DNS/route rollback), and **Both**; `Rule`, `Global`, and `Direct` routing modes.
+- **Hybrid Standalone + Groups:** Support for flat server lists and Clash/Mihomo `proxy-groups`, 3-layer routing rules, domain DNS routing, and drag-and-drop **App Flows** for Windows processes.
+- **Subscriptions & Security:** URI, Base64, Xray JSON, Clash/Mihomo YAML, Happ/Incy/3x-ui headers, `x-rift-config`, encrypted `RIFT1` envelopes, and compact `RSK1` keys (DPAPI-protected on Windows).
+- **Diagnostics & Efficiency:** Dual ping, speed test, 12-service availability & region check, live connection monitor with per-app VPN/Direct stats, offline route map with `tracert`, and **Lightweight Mode** in the system tray.
 
-## Какую сборку выбрать
+## Choosing a Build
 
-- **`Rift_1.0.0_x64-setup.exe`** — рекомендуемый установщик в `Program Files`. Поддерживает все режимы, включая `TUN` и «Вместе».
-- **`Rift_1.0.0_x64-portable.zip`** — портативный архив без установки (режим Системного прокси; установка системной службы `RiftTunService` требует установки в `Program Files`).
+- **`Rift_1.0.0_x64-setup.exe`** — Recommended installer (`Program Files`). Supports all modes including `TUN` and `Both`.
+- **`Rift_1.0.0_x64-portable.zip`** — Portable archive without installation (System Proxy mode; `RiftTunService` requires installation in `Program Files`).
 
-## Контрольные суммы (SHA-256)
+## Checksums (SHA-256)
 
 ```text
 48dd6a45b40fe5152c34af2acaf9867192254fa36bb262b8364676fd9e83e115  Rift_1.0.0_x64-setup.exe
