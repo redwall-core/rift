@@ -1,0 +1,8 @@
+# Release binaries are attached to GitHub Releases, never committed to git.
+release-artifacts/
+*.exe
+*.zip
+*.msi
+*.dll
+.DS_Store
+Thumbs.db
