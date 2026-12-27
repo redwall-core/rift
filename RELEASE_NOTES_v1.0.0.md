@@ -18,6 +18,6 @@
 ## Контрольные суммы (SHA-256)
 
 ```text
-e45ed171cf390116acf13e7bc9db0c1fcf1647571e59d3e8063cc0c14bc80fda  Rift_1.0.0_x64-setup.exe
-552d8c0f1a45c922da6dd482160e6f7e54fa63f11e7cab21da2db34cdbc74c45  Rift_1.0.0_x64-portable.zip
+22b6f7cc7f0560e24322c54cd669db3236823f832425369eb413fb402abad4ea  Rift_1.0.0_x64-setup.exe
+4c99b10806a975483f25843ef04970ba404da133c87f487545f60e7942de1a25  Rift_1.0.0_x64-portable.zip
 ```
