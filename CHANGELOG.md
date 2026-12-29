@@ -2,6 +2,31 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.0.3] — 2026-12-29
+
+### Windows x64 (`v1.0.3`)
+- **Zero-Drop Live Routing & App Proxy Reload:** Changing routing rules, DNS rules, or per-app proxy modes (`Off` / `Bypass` / `Only Selected`) now updates the active router and connection tracker in-place without tearing down live outbound tunnels or dropping active games/sessions.
+- **Target Group Selection in User Rules:** Added direct selection of active subscription proxy groups in the **Add Rule → Action** dropdown alongside `PROXY`, `DIRECT`, and `BLOCK`.
+- **Cross-Platform Update Checker:** Desktop update checks now filter out Android-only releases (`android-*` / `.apk`-only) when querying GitHub Releases.
+
+### Android (`v1.0.0` — Initial Release)
+- **Native Kotlin + Jetpack Compose (Liquid Glass):** Full feature parity with Rift Desktop across Home, Servers (Standalone & Groups, Grid/List, multi-step drag reorder, sorting, custom server injection), Test (speed test + 12-service availability & region check), Rules (3-layer routing, DNS rules, App Proxy, App Flows, GeoData), Connections (Active/Closed/By App + offline route map), and Logs.
+- **Isolated `:vpn` Process & Battery Efficiency:** Dedicated `:vpn` `VpnService` process with `GOMEMLIMIT=32MiB`, `GOGC=35`, screen-off idle pause, 60 s idle watchdog, bounded transient WakeLock, and **16 KB ELF + APK page alignment** for Android 15+.
+- **All Major Architectures:** Ships signed APKs for `arm64-v8a`, `armeabi-v7a`, and `x86_64` (Android 8.0+ / API 26+).
+- **Offline QR Scanner & Live Notification:** Built-in CameraX + ZXing QR import (zero Google Play Services dependency), Quick Settings Tile, Android 13+ notification permission flow, and live speed/traffic/latency VPN notification.
+- **Android GeoData & Bootstrap DNS Fix:** Added protected bootstrap DNS fallback (`1.1.1.1` / `8.8.8.8` / `77.88.8.8`) for Go's pure-Go resolver on Android so `geosite.dat` / `geoip.dat` updates and latency/traceroute checks work reliably without `/etc/resolv.conf`.
+
+#### Checksums (SHA-256)
+```text
+48feb620e1b9f63eeba83cd41ca22d3084ca410eb48f57a3df969be03750d887  Rift_1.0.3_x64-setup.exe
+67f6809ab032ad880a3633d7c9b77cab0831cfe8012ba825b90356d6bd7b6a06  Rift_1.0.3_x64-portable.zip
+d57afbfbcbb599a478df33934090382a87465e46725f034e0bf3a6092bfd1b6d  Rift_1.0.0_android-arm64-v8a.apk
+adbf4040fef0e3f18f422b95e00b81624d80bffc22b93a8bed057f96ad1d060a  Rift_1.0.0_android-armeabi-v7a.apk
+95a0a92b6408609bb0cfa85f090d09d8f60032b2244a191e6731ba7e3f95b7e9  Rift_1.0.0_android-x86_64.apk
+```
+
+---
+
 ## [1.0.1] — 2026-12-28
 
 ### Windows x64
