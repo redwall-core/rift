@@ -2,28 +2,29 @@
 
 All notable changes to **Rift** are documented in this file.
 
-## [1.0.3] — 2026-12-29
+## [1.0.2] — 2026-12-29
 
-### Windows x64 (`v1.0.3`)
+### Windows x64 (`v1.0.2`)
+- **High-Throughput TUN & Zero-Bottleneck Speedtest:** Raised default virtual TUN `MTU` to `9000` (6× fewer userspace gVisor packets per MB), removed HTTP/2 single-TCP multiplexing and per-chunk mutex contention in the built-in Speedtest (now 6 independent TCP streams with 256 KB buffers), and preserved `buf.TimeoutReader` delegation in `conntrack`.
 - **Zero-Drop Live Routing & App Proxy Reload:** Changing routing rules, DNS rules, or per-app proxy modes (`Off` / `Bypass` / `Only Selected`) now updates the active router and connection tracker in-place without tearing down live outbound tunnels or dropping active games/sessions.
 - **Target Group Selection in User Rules:** Added direct selection of active subscription proxy groups in the **Add Rule → Action** dropdown alongside `PROXY`, `DIRECT`, and `BLOCK`.
 - **Cross-Platform Update Checker:** Desktop update checks now filter out Android-only releases (`android-*` / `.apk`-only) when querying GitHub Releases.
 
-### Android (`v1.0.0` — Initial Release)
-- **Native Kotlin + Jetpack Compose (Liquid Glass):** Full feature parity with Rift Desktop across Home, Servers (Standalone & Groups, Grid/List, multi-step drag reorder, sorting, custom server injection), Test (speed test + 12-service availability & region check), Rules (3-layer routing, DNS rules, App Proxy, App Flows, GeoData), Connections (Active/Closed/By App + offline route map), and Logs.
-- **Isolated `:vpn` Process & Battery Efficiency:** Dedicated `:vpn` `VpnService` process with `GOMEMLIMIT=32MiB`, `GOGC=35`, screen-off idle pause, 60 s idle watchdog, bounded transient WakeLock, and **16 KB ELF + APK page alignment** for Android 15+.
+### Android (`v1.0.2` — Initial Public Release)
+- **Native Kotlin + Jetpack Compose (Liquid Glass):** Full feature parity with Rift Desktop across Home, Servers (Standalone & Groups, Grid/List, multi-step drag reorder, sorting, custom server injection), Test (6-stream speed test + 12-service availability & region check), Rules (3-layer routing, DNS rules, App Proxy, App Flows, GeoData), Connections (Active/Closed/By App + offline route map), and Logs.
+- **Isolated `:vpn` Process, MTU 9000 & Battery Efficiency:** Dedicated `:vpn` `VpnService` process with `MTU = 9000`, `GOMEMLIMIT=32MiB`, `GOGC=35`, screen-off idle pause, 60 s idle watchdog, bounded transient WakeLock, and **16 KB ELF + APK page alignment** for Android 15+.
 - **All Major Architectures:** Ships signed APKs for `universal` (all Android 8.0+ devices), `arm64-v8a`, `armeabi-v7a`, and `x86_64`.
 - **Offline QR Scanner & Live Notification:** Built-in CameraX + ZXing QR import (zero Google Play Services dependency), Quick Settings Tile, Android 13+ notification permission flow, and live speed/traffic/latency VPN notification.
 - **Android GeoData & Bootstrap DNS Fix:** Added protected bootstrap DNS fallback (`1.1.1.1` / `8.8.8.8` / `77.88.8.8`) for Go's pure-Go resolver on Android so `geosite.dat` / `geoip.dat` updates and latency/traceroute checks work reliably without `/etc/resolv.conf`.
 
 #### Checksums (SHA-256)
 ```text
-48feb620e1b9f63eeba83cd41ca22d3084ca410eb48f57a3df969be03750d887  Rift_1.0.3_x64-setup.exe
-67f6809ab032ad880a3633d7c9b77cab0831cfe8012ba825b90356d6bd7b6a06  Rift_1.0.3_x64-portable.zip
-a81ef21af5b60a10dc425a8e077950658f1b4635eec89fe95c55a1961c0cabe4  Rift_1.0.0_android-universal.apk
-d57afbfbcbb599a478df33934090382a87465e46725f034e0bf3a6092bfd1b6d  Rift_1.0.0_android-arm64-v8a.apk
-adbf4040fef0e3f18f422b95e00b81624d80bffc22b93a8bed057f96ad1d060a  Rift_1.0.0_android-armeabi-v7a.apk
-95a0a92b6408609bb0cfa85f090d09d8f60032b2244a191e6731ba7e3f95b7e9  Rift_1.0.0_android-x86_64.apk
+f65c5d2171ed0fb9a55b11fb25f5c5ea96c4eef49e40615c1e41b315d3b895c3  Rift_1.0.2_x64-setup.exe
+c67cd09fe44772164f6da954d8a513b5918f4148d34ec784613a0786cc471634  Rift_1.0.2_x64-portable.zip
+557253d4f8aaa1d38278a32f33438477be122734f9533a58d02e28378e685db9  Rift_1.0.2_android-universal.apk
+b767330a44c81de57a0bad8dcb61db7e6d850f5d3594f878a21354c1061d952f  Rift_1.0.2_android-arm64-v8a.apk
+3fa7b293990a88576d813c01d3e49fc0c6be4b7e67c05a414955e0a3b2d379f1  Rift_1.0.2_android-armeabi-v7a.apk
+74ce6ae8dbf67a2b034f9f53cf87a12a18dfaa4f9765222536d560eedcecf3f4  Rift_1.0.2_android-x86_64.apk
 ```
 
 ---
