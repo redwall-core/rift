@@ -20,12 +20,12 @@ All notable changes to **Rift** are documented in this file.
 
 #### Checksums (SHA-256)
 ```text
-d460b283a3d925a3c64eaf6a31e6a1d82b1ab92ad900d9ce37874175de7e69b7  Rift_1.0.2_x64-setup.exe
-85682f590a6a502ba81c33bf5000b89a7c873e53417c9c2e2b37096df9a7a511  Rift_1.0.2_x64-portable.zip
-752f6d8285d5b7eac0eaec54bd0cb3a4482e1447b69ec4f4b9d410284d0dcde7  Rift_1.0.2_android-universal.apk
-a1adf99504bbd25806517f6d5dd49001ac337055271fa6d772623154168f0d7a  Rift_1.0.2_android-arm64-v8a.apk
-6db32c5a1cbddb1f5d65ccbb95a0bd962c541482fa9b3103c53f7587bc388149  Rift_1.0.2_android-armeabi-v7a.apk
-66d27a04a8d22808bb8a82be41fbcb2c9a956406806e46958eb1af807651fdd6  Rift_1.0.2_android-x86_64.apk
+2b9216704e734051fd0977754a0b53725962ccbf743703b34f365ec309a7d10d  Rift_1.0.2_x64-setup.exe
+4ef3d483043ee5dda27b8bfa6528aeeb30274eaaa2bb1d3a424983b77bc0bf52  Rift_1.0.2_x64-portable.zip
+5fff35ad3df0634e465d82d510120303ab094fec28eb5c07b44fb0b9a63df37e  Rift_1.0.2_android-universal.apk
+1a99b9e8e687f6c2cbcb18869126560c5f4d2ed326e65cf6d115c9f76ce8efdb  Rift_1.0.2_android-arm64-v8a.apk
+d883a2d4811b498cf313c2b6d464452c54d5ab240bb0b45e24269bb3400f2aff  Rift_1.0.2_android-armeabi-v7a.apk
+dba7bc0b42199046b38d6d846599bab28c44864a6117e38dd49b48f2d7d26600  Rift_1.0.2_android-x86_64.apk
 ```
 
 ---
