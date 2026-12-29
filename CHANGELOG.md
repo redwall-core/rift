@@ -5,7 +5,8 @@ All notable changes to **Rift** are documented in this file.
 ## [1.0.2] — 2026-12-29
 
 ### Windows x64 (`v1.0.2`)
-- **High-Throughput TUN & Zero-Bottleneck Speedtest:** Raised default virtual TUN `MTU` to `9000` (6× fewer userspace gVisor packets per MB), removed HTTP/2 single-TCP multiplexing and per-chunk mutex contention in the built-in Speedtest (now 6 independent TCP streams with 256 KB buffers), and preserved `buf.TimeoutReader` delegation in `conntrack`.
+- **High-Throughput TUN & Zero-Bottleneck Speedtest:** Raised default virtual TUN `MTU` to `9000` (6× fewer userspace gVisor packets per MB), removed HTTP/2 single-TCP multiplexing and per-chunk mutex contention in the built-in Speedtest (now 6 independent TCP streams with 256 KB buffers and server-confirmed upload chunks so mid-test and final upload Mbps match accurately), and preserved `buf.TimeoutReader` delegation in `conntrack`.
+- **Compact 3-Column Home Layout:** Preserved the 3-column Home layout down to `860px` width (fixing single-column collapse on `1280–1366px` screens and `1920×1080` at `125–150%` Windows DPI scaling), and placed the connect crystal first on narrow windows.
 - **Zero-Drop Live Routing & App Proxy Reload:** Changing routing rules, DNS rules, or per-app proxy modes (`Off` / `Bypass` / `Only Selected`) now updates the active router and connection tracker in-place without tearing down live outbound tunnels or dropping active games/sessions.
 - **Target Group Selection in User Rules:** Added direct selection of active subscription proxy groups in the **Add Rule → Action** dropdown alongside `PROXY`, `DIRECT`, and `BLOCK`.
 - **Cross-Platform Update Checker:** Desktop update checks now filter out Android-only releases (`android-*` / `.apk`-only) when querying GitHub Releases.
@@ -19,12 +20,12 @@ All notable changes to **Rift** are documented in this file.
 
 #### Checksums (SHA-256)
 ```text
-f65c5d2171ed0fb9a55b11fb25f5c5ea96c4eef49e40615c1e41b315d3b895c3  Rift_1.0.2_x64-setup.exe
-c67cd09fe44772164f6da954d8a513b5918f4148d34ec784613a0786cc471634  Rift_1.0.2_x64-portable.zip
-557253d4f8aaa1d38278a32f33438477be122734f9533a58d02e28378e685db9  Rift_1.0.2_android-universal.apk
-b767330a44c81de57a0bad8dcb61db7e6d850f5d3594f878a21354c1061d952f  Rift_1.0.2_android-arm64-v8a.apk
-3fa7b293990a88576d813c01d3e49fc0c6be4b7e67c05a414955e0a3b2d379f1  Rift_1.0.2_android-armeabi-v7a.apk
-74ce6ae8dbf67a2b034f9f53cf87a12a18dfaa4f9765222536d560eedcecf3f4  Rift_1.0.2_android-x86_64.apk
+1f9e6c001378030e478171ba4e02574bf2087b4b46c99323c6bca1da1715aae0  Rift_1.0.2_x64-setup.exe
+fc6aada9d6aecc2c779257b9cf10199f3be87b526aa6cbba506a3b52b2b121a8  Rift_1.0.2_x64-portable.zip
+fc69e4af8c09d96f07b675db262e4079463ebe145f04bb015b3237f45c7dfb42  Rift_1.0.2_android-universal.apk
+3d5c3ffe1e3e661b6cada3960a641582a3edd9445b93a386ba67971240e971b2  Rift_1.0.2_android-arm64-v8a.apk
+08d1cf880f97e718f933d40586c7e35a4cd281eb29c38e4eacae1121299e267a  Rift_1.0.2_android-armeabi-v7a.apk
+4557c61bc62b1949abc9859a85fda66a6a943d3c757b080f87bd5017b642eccd  Rift_1.0.2_android-x86_64.apk
 ```
 
 ---
