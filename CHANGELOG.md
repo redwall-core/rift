@@ -12,7 +12,7 @@ All notable changes to **Rift** are documented in this file.
 ### Android (`v1.0.0` — Initial Release)
 - **Native Kotlin + Jetpack Compose (Liquid Glass):** Full feature parity with Rift Desktop across Home, Servers (Standalone & Groups, Grid/List, multi-step drag reorder, sorting, custom server injection), Test (speed test + 12-service availability & region check), Rules (3-layer routing, DNS rules, App Proxy, App Flows, GeoData), Connections (Active/Closed/By App + offline route map), and Logs.
 - **Isolated `:vpn` Process & Battery Efficiency:** Dedicated `:vpn` `VpnService` process with `GOMEMLIMIT=32MiB`, `GOGC=35`, screen-off idle pause, 60 s idle watchdog, bounded transient WakeLock, and **16 KB ELF + APK page alignment** for Android 15+.
-- **All Major Architectures:** Ships signed APKs for `arm64-v8a`, `armeabi-v7a`, and `x86_64` (Android 8.0+ / API 26+).
+- **All Major Architectures:** Ships signed APKs for `universal` (all Android 8.0+ devices), `arm64-v8a`, `armeabi-v7a`, and `x86_64`.
 - **Offline QR Scanner & Live Notification:** Built-in CameraX + ZXing QR import (zero Google Play Services dependency), Quick Settings Tile, Android 13+ notification permission flow, and live speed/traffic/latency VPN notification.
 - **Android GeoData & Bootstrap DNS Fix:** Added protected bootstrap DNS fallback (`1.1.1.1` / `8.8.8.8` / `77.88.8.8`) for Go's pure-Go resolver on Android so `geosite.dat` / `geoip.dat` updates and latency/traceroute checks work reliably without `/etc/resolv.conf`.
 
@@ -20,6 +20,7 @@ All notable changes to **Rift** are documented in this file.
 ```text
 48feb620e1b9f63eeba83cd41ca22d3084ca410eb48f57a3df969be03750d887  Rift_1.0.3_x64-setup.exe
 67f6809ab032ad880a3633d7c9b77cab0831cfe8012ba825b90356d6bd7b6a06  Rift_1.0.3_x64-portable.zip
+a81ef21af5b60a10dc425a8e077950658f1b4635eec89fe95c55a1961c0cabe4  Rift_1.0.0_android-universal.apk
 d57afbfbcbb599a478df33934090382a87465e46725f034e0bf3a6092bfd1b6d  Rift_1.0.0_android-arm64-v8a.apk
 adbf4040fef0e3f18f422b95e00b81624d80bffc22b93a8bed057f96ad1d060a  Rift_1.0.0_android-armeabi-v7a.apk
 95a0a92b6408609bb0cfa85f090d09d8f60032b2244a191e6731ba7e3f95b7e9  Rift_1.0.0_android-x86_64.apk
