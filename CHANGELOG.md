@@ -2,6 +2,32 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.0.5] — 2026-12-30
+
+### Windows x64 & Android (`v1.0.5`)
+- **Interactive Emoji-Trigger Cards in Groups & Standalone Modes:** Fixed emoji-trigger info cards (`🔔` notice, `⚠️` warning, `❓` tip) in **Groups** mode on both Desktop and Android, with distinct icons and accent colors per category (amber warning, sky-blue notice, violet tip), non-clickable/non-draggable behavior, and multiline **Title + Description** formatting (`\n`).
+- **Reliable Group Drag-and-Drop Persistence:** `ReorderProxyGroup` now atomically switches the subscription's sort mode to `custom` before applying `GroupProxyOrder`, preventing manual server reordering in Groups mode from being ignored when the subscription was previously in `sub_order` mode.
+
+### Windows x64 (`v1.0.5`)
+- **Stable Server Drag-and-Drop:** Refactored `ServersView` pointer drag tracking to use a ref-backed drop target with `pointerup` hit-test fallback instead of re-registering window listeners on every hover change, fixing drops that highlighted target cards without saving the new order.
+
+### Android (`v1.0.5`)
+- **Live Visual Drag-and-Drop Reordering:** Rebuilt server drag-and-drop with `PointerEventPass.Initial` gesture ownership, smooth live slot swapping with 110 ms oscillation hysteresis, opaque lifted card styling, optimistic ordering during IPC save, and `suspend` profile reload so server order never snaps back on subsequent taps or app restarts.
+- **Home Quick Server Picker in Groups Mode:** Selecting a server from the Home screen's quick-picker sheet in **Groups** mode now updates the primary proxy group (e.g. `База`) and reconnects immediately, matching the Servers tab behavior 1:1.
+- **Speedtest Full-Mode Traffic Warning:** Added the high-traffic amber warning banner when **Full** speedtest mode is selected (all 8 locales), matching Desktop parity.
+
+#### Checksums (SHA-256)
+```text
+001a725e79cb7001d02da5a815edaa994557075449d1cc6ef581ad603a39a372  Rift_1.0.5_x64-setup.exe
+ed4fc2b7e0ef0dbe1811eb70e629c66e34bb21f538874b759f39f67e323d5b5d  Rift_1.0.5_x64-portable.zip
+7c16462f50c8654c01f2120b1587596060158b0adfbd4778227326153927317d  Rift_1.0.5_android-universal.apk
+908fec334580a29075efe026c290fb221275dedb526b564481e90ee3062bb430  Rift_1.0.5_android-arm64-v8a.apk
+085471ddceac77a75ab66cc894fc3626719ce5ddd03b95e94f8234889ba291de  Rift_1.0.5_android-armeabi-v7a.apk
+0f7b26278f119bc335f2120b1587596060158b0adfbd4778227326153927317d  Rift_1.0.5_android-x86_64.apk
+```
+
+---
+
 ## [1.0.4] — 2026-12-30
 
 ### Windows x64 & Android (`v1.0.4`)
