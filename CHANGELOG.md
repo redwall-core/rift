@@ -2,6 +2,23 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.0.6] — 2026-12-30
+
+### Windows x64 & Android (`v1.0.6`)
+- **RIFT1 Sealed Envelope XDRIVE & Full DNS Parity:** Extended `SealedPayload` to parse `xrayConfigs` (with automatic deduplication against URI nodes and full support for XDRIVE-only sealed subscriptions) and top-level `dns` (`remote`, `direct`, `fake_dns`, and `rules`), bringing RIFT1 encrypted subscriptions to full 1:1 parity with plain mode and native 3x-ui integration.
+
+#### Checksums (SHA-256)
+```text
+d791814c4d9493d2eed6159bbe5228e51f988616549aad69341771de259efec8  Rift_1.0.6_x64-setup.exe
+3a0ded3fd7a1fdae77cdbabf56beffe697524a731a8979a32c125f94d07e7e87  Rift_1.0.6_x64-portable.zip
+2c537eb16219d10dc0df2e560eb197c4f846553c07e16cc2f07a1cb360a9e7b6  Rift_1.0.6_android-universal.apk
+68d224df4d62c74b6e1580c2bec461b059eb76cd53c6502ed4643ee3c01fbffd  Rift_1.0.6_android-arm64-v8a.apk
+0743df2379362c4cc28da3a5788f9bc3a55123d27ff60de4a3ac5107c21aad0c  Rift_1.0.6_android-armeabi-v7a.apk
+c4d504f6da58e6367f96aff45999a8b28b100f8089eb40d2b0c1ea34fd5a12cf  Rift_1.0.6_android-x86_64.apk
+```
+
+---
+
 ## [1.0.5] — 2026-12-30
 
 ### Windows x64 & Android (`v1.0.5`)
