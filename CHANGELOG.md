@@ -2,6 +2,27 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.0.4] — 2026-12-30
+
+### Windows x64 & Android (`v1.0.4`)
+- **Xray JSON Flat VMess Support (`VMess + HTTPUpgrade` / Xray v26):** Updated the Xray JSON subscription parser to support both classic `vnext[]` and modern flat Xray v26 `vmess` outbound settings (`address`, `port`, `id`, `security`), fixing VMess servers in JSON subscriptions (including mixed `XDRIVE` + `VMess` subscriptions) that previously fell back to unresolved group placeholders.
+- **Subscription Order Reset (`sub_order`):** Switching a subscription's sort mode back to **Subscription order** now clears saved manual group reorder overlays (`GroupProxyOrder` / `CustomNodeOrder`) so newly added servers appear at their exact provider-defined positions instead of at the end of the group.
+
+### Android (`v1.0.4`)
+- **Vector Country Flags:** Added crisp vector rendering for the European Union flag (`🇪🇺 EU`) along with 13 additional country flags (`EE`, `LV`, `LT`, `AT`, `CZ`, `NO`, `ES`, `SG`, `HK`, `CA`, `KZ`, `RO`, `BG`).
+
+#### Checksums (SHA-256)
+```text
+350baccd8feaa79915cfeec26ebc3f014df70faf602d84c56d0435fbcb7c2cbc  Rift_1.0.4_x64-setup.exe
+92dfadbee7cf8e63ab6df6574ba233e3b53056b4fb96f5e29997f8c77b867259  Rift_1.0.4_x64-portable.zip
+7def3845361032fbb8a46c5b12e1f244ace987f970bca1570375cbaa2e844cf9  Rift_1.0.4_android-universal.apk
+ae6d5dd296c3c67a7ef674106bb5f71a7b585a5d83db61599dc277765bfe8f7b  Rift_1.0.4_android-arm64-v8a.apk
+a1c2d0e717892335e48bd4fed0a5b60abe0c52bf507f2a8b03986f1ce6c82825  Rift_1.0.4_android-armeabi-v7a.apk
+e44d80c853cae158027b019e6b12e79eaf144730eecb439d5b65e714e96e421b  Rift_1.0.4_android-x86_64.apk
+```
+
+---
+
 ## [1.0.3] — 2026-12-30
 
 ### Android (`v1.0.3`)
