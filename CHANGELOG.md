@@ -2,6 +2,22 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.0.3] — 2026-12-30
+
+### Android (`v1.0.3`)
+- **Subscription Card Themes (`remote_config.theme`):** Fixed Android subscription deserialization so provider-supplied `x-rift-config` / `x-rift-config-url` Liquid Glass themes (`bgGradient`, `borderColor`, `accentColor`, `cardBgColor`, `progressFromColor` / `progressToColor`, `bannerBgColor`, etc.) apply on both Home and Servers screens when **Allow subscription theme** is enabled.
+- **Vector Icons & Styles for Custom Action Buttons:** Mapped all 12 provider button icon keys (`globe`, `send`, `message-circle`, `shield`, `credit-card`, `life-buoy`, `zap`, `star`, `bell`, `external-link`, `sparkles`, `book-open`) to crisp Material vector icons instead of raw text labels, and added full support for all 5 button styles (`glass`, `accent`, `success`, `warning`, `danger`).
+
+#### Checksums (SHA-256)
+```text
+1a3c98f182e4f5b99fd0185827cea6d172b0ac3474b5657f85dbb5630cad365e  Rift_1.0.3_android-universal.apk
+6d33cbce847dc148d3eca7b7a2c9952cef12e1e15387cf16b4b8533c778e6b0a  Rift_1.0.3_android-arm64-v8a.apk
+f0ecd99d8bd07bbcd8f8a135912d69957b6c7c61a3b109215dac9d26fcc430ce  Rift_1.0.3_android-armeabi-v7a.apk
+456dfaff70bab07ec46050c6fd64a136faf5b632444c918ac0508d6228d5fd21  Rift_1.0.3_android-x86_64.apk
+```
+
+---
+
 ## [1.0.2] — 2026-12-29
 
 ### Windows x64 (`v1.0.2`)
