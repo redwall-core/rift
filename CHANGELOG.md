@@ -2,6 +2,31 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.0] — 2026-12-31
+
+### Windows x64 & Android (`v1.1.0`)
+- **User-Agent & Device Constructor (Developer Settings):** Added a built-in User-Agent and device identity constructor with presets (`Happ`, `Incy`, `Clash Mi`, `FlClash`, `Koala Clash`, `Clash Verge Rev`, `v2rayNG`, `v2rayN`, `Hiddify`, `Shadowrocket`, or custom) and optional device headers (`x-hwid`, `x-device-*`) to work with providers that restrict specific clients or devices.
+- **Faster Tunnels & Lower Latency:** Optimized data streaming, UDP handling, connection keepalive, and DNS resolution for lower gaming ping and more stable throughput; added an opt-in TCP Fast Open toggle in Developer Settings.
+- **Connection Reliability:** Eliminated brief periodic reconnects and stale sockets after sleep/wake or Wi-Fi ↔ mobile network switches, improved tunnel health monitoring, and fixed editable inputs in Developer Settings.
+- **Security Hardening:** Hardened subscription, geodata, and backup handling, isolated Portable mode data on Windows, and upgraded `RIFT1` sealed-envelope key derivation.
+- **UI, Themes & Localization:** Polished Light, Pastel, and RTL themes, improved modal accessibility, and updated all 8 supported languages.
+
+### Android (`v1.1.0`)
+- **Home Screen Widget:** Added a minimalist Liquid Glass home screen widget displaying connection state, active server, and ping with one-tap toggle — automatically styled with your active subscription's theme.
+- **Battery & Background Stability:** Reduced UI redraw overhead during active sessions and improved background VPN resilience across Android 8–16 and OEM battery managers.
+
+#### Checksums (SHA-256)
+```text
+f07db445ec5d7f23856b9772d8c5624896208a615b7c9b8d8a0ad7b48faae476  Rift_1.1.0_x64-setup.exe
+080e7c0f38668bd5c435de666c20e56b8704284e9b151bc6933a1b19bccfaf67  Rift_1.1.0_x64-portable.zip
+71738dcb51dfeb195852af6de82778038359e79ae95c8edcfbe7e679fc39e4ff  Rift_1.1.0_android-universal.apk
+a6c5aa6573e13274b0c1a4dcd0ac76e4b3de93529ce681ebc3e21115f85446c1  Rift_1.1.0_android-arm64-v8a.apk
+4f6f266efd2d86562903a774e6787be1a8ec99ffb4031781015dda19fc7b8d73  Rift_1.1.0_android-armeabi-v7a.apk
+c4fba50edc6ea62d7abb83a85446eda09d639ec6377634ff5e7f555c7612770b  Rift_1.1.0_android-x86_64.apk
+```
+
+---
+
 ## [1.0.6] — 2026-12-30
 
 ### Windows x64 & Android (`v1.0.6`)
