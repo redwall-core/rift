@@ -2,6 +2,27 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.1] — 2027-01-01
+
+### Windows x64 & Android (`v1.1.1`)
+- **Instant DNS Resolution in TUN Mode:** Eliminated 4-second timeouts on IPv4-only domains (`AAAA` queries) and 12-second stalls on non-IP DNS queries (`HTTPS`/`SVCB`/`SRV`/`TXT`), dramatically speeding up app startup, web browsing, and game connections.
+- **Reliable Update Check (Windows):** Fixed false "Update server unavailable" errors caused by the `AAAA` DNS stall and tight timeout.
+
+### Android (`v1.1.1`)
+- **Zero-Drop Background & Screen-On Stability:** Fixed spontaneous disconnects in games (e.g. Clash Royale) and messengers (Telegram) caused by background secondary-network flapping and screen-on events resetting active sockets.
+
+#### Checksums (SHA-256)
+```text
+b2a336861eab94efa48858580bb542a747c8b9917ce418bdd1dcb8dceea4eb92  Rift_1.1.1_x64-setup.exe
+b42b908c195181777c2b499b6fea7f241de45ba8ab686b8e994fb74ffccb40bd  Rift_1.1.1_x64-portable.zip
+cade9dedb710b7ec6dee8d8c0d669cce6c65f098f2f4ec8798d83f5deeee24b8  Rift_1.1.1_android-universal.apk
+4066a90e161aeba50eb8f7502d60a3a8a9558090fb5b66f3652a7a21a2654c7c  Rift_1.1.1_android-arm64-v8a.apk
+7a28be801eaad7a090155f24c09a44554ac78f0df6dc49089f7a78929617deaf  Rift_1.1.1_android-armeabi-v7a.apk
+c7105924946595133061ed99531047dc9b6d11c2114bf2d24df08f25c5f67779  Rift_1.1.1_android-x86_64.apk
+```
+
+---
+
 ## [1.1.0] — 2026-12-31
 
 ### Windows x64 & Android (`v1.1.0`)
