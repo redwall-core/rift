@@ -2,6 +2,31 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.3] — 2027-01-02
+
+### Windows x64 & Android (`v1.1.3`)
+- **Provider Auto-Update Interval & Per-Subscription Controls:** Background auto-update now automatically honors each subscription's `profile-update-interval` header (instead of always falling back to the global 6h timer), and both Windows and Android now expose per-subscription auto-update controls (`Auto / On / Off` + custom interval) showing the provider's recommended interval.
+- **Accurate Server & Group Counts:** Subscription badges now count real visible servers (excluding informational notice/warning/tip cards), and group headers now count only resolved visible selectable entries instead of raw group array lengths.
+- **First-Import Panel Parity:** On initial subscription import, Rift now automatically applies the provider's `preferred_mode` (`grouped` / `standalone`) and `default_mode` (`rule` / `global` / `direct`) without overwriting user preferences on later refreshes.
+
+### Windows x64 (`v1.1.3`)
+- **UI & Defaults Polish:** Fixed the QR/Share modal header alignment so the title and icon sit flush with the modal body, wired the subscription card clock icon directly to per-subscription options, and ensured auto-update defaults to enabled on fresh installs.
+
+### Android (`v1.1.3`)
+- **Widget Corner Alignment & Localized Units:** Matched the adaptive home screen widget's background corner radius pixel-for-pixel to its `20dp` vector border (eliminating corner gaps across all sizes) and localized hour suffixes (`ч`, `год`, `Std.`, `sa`, `小时`, `ساعت`, `h`) across all 8 languages.
+
+#### Checksums (SHA-256)
+```text
+429640b9f73842253499cd8b055958dfe9b53e24aba86fa5f881237491585db7  Rift_1.1.3_x64-setup.exe
+ee47e1cce4a34e4dc2b3780f12a04d9cdd08ecdb7f60ec9f5a3fa396eae2f86a  Rift_1.1.3_x64-portable.zip
+2a6e473adc460c8974ab02a8d1f4f4542564d6eff4441ecd241998a96ce261b6  Rift_1.1.3_android-universal.apk
+2d11350135206cf646c421cce1646be8557356f7a13c98b3496900c8448c12fa  Rift_1.1.3_android-arm64-v8a.apk
+6a4d80235b06cafefa6d436c0bd459642724debf6c6d038d4b316bc0ea37fa3d  Rift_1.1.3_android-armeabi-v7a.apk
+fa29a4cd25f3e5e7bc4ac7946f0e91261522810b77817b9c09c8bb7b2cefb691  Rift_1.1.3_android-x86_64.apk
+```
+
+---
+
 ## [1.1.2] — 2027-01-02
 
 ### Windows x64 & Android (`v1.1.2`)
