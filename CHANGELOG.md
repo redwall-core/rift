@@ -2,6 +2,34 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.2] — 2027-01-02
+
+### Windows x64 & Android (`v1.1.2`)
+- **20 Themes & Compact Selectors:** Added 12 new themes — including **Cyberpunk**, **Synthwave**, **Sakura**, **Crimson**, **Amber CRT**, **Ocean**, **Forest**, **Sunset**, **Lavender**, **Sepia**, **Monochrome OLED**, and **High Contrast** — grouped cleanly inside a compact 4-slot selector for both themes and languages, with full WCAG contrast polish across all light, dark, and OLED palettes.
+- **Automatic User-Agent Fallback:** Enabled automatic User-Agent fallback by default (with a dedicated toggle accessible outside Developer Mode) so subscriptions from providers that reject unknown clients import seamlessly without manual setup.
+- **Persistent Update Indicator:** Added an always-visible update badge in the title bar / top header alongside a more prominent update banner on the Home screen so new releases are never missed.
+- **About & Community Links:** Added a direct `@RiftVPN` Telegram channel link alongside `rift.redwall.run`, plus clipboard fallback when no external browser is available.
+- **Localization & Accessibility:** Fixed truncated hotkey hints and narrow-screen button layouts, eliminated remaining untranslated strings across all 8 languages, and improved keyboard, screen-reader, and Persian RTL support.
+
+### Windows x64 (`v1.1.2`)
+- **TUN Service Recovery & Pipe Resilience:** Hardened communication with the background TUN service so transient spikes, idle wakeups, or abrupt disconnects recover cleanly without leaving stale tunnels or surfacing pipe errors.
+
+### Android (`v1.1.2`)
+- **Adaptive Home Screen Widget:** Redesigned the widget to adapt cleanly to every size (`2x1`–`5x1`, `2x2`–`3x3`, `2x3`) with inline ping on compact rows, balanced spacing on multi-row layouts, one-tap pin from Settings, and OEM-safe tap-to-connect fallback.
+- **Instant Startup Theme & OEM Stability:** Eliminated the dark-theme flash on app launch, fixed Settings screen crashes on certain devices, replaced missing arrow glyphs on older fonts with crisp vector icons, fixed IPv6 DNS blackholing for websites/YouTube in TUN mode, and enabled transient handover wake-lock protection across all OEMs.
+
+#### Checksums (SHA-256)
+```text
+c04462753af932de3dd33428e4b41d0a0ad62bfdec637d943968c4f27bfc7a41  Rift_1.1.2_x64-setup.exe
+99b4eb506e945f0e7bd98d73d63248e1007b294031f55b1d520f9d6e6e48bc41  Rift_1.1.2_x64-portable.zip
+ef789f1f4bd79bd841b9aa32b16d6ed2446ec11ca88dee9ff2ed862eaa7a72d8  Rift_1.1.2_android-universal.apk
+5948fccaedfd46933b136c3b7a56eab15be4ebf6d3bf6a0929e60434263f8266  Rift_1.1.2_android-arm64-v8a.apk
+5b00f2912830fb3b092d128b46915771096d542b06068a0de1622bec43d42d21  Rift_1.1.2_android-armeabi-v7a.apk
+dbdd105f133e581ba89d4fe0d16f43b84041d043c82ffcddb9c60d4343be34cb  Rift_1.1.2_android-x86_64.apk
+```
+
+---
+
 ## [1.1.1] — 2027-01-01
 
 ### Windows x64 & Android (`v1.1.1`)
