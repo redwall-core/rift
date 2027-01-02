@@ -2,6 +2,26 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.5] — 2027-01-02
+
+### Android (`v1.1.5`)
+- **Dedicated 1×1 Home Screen Widget (`Rift 1×1`):** Added a standalone native `1×1` power-button widget alongside the main adaptive widget so OEM launchers that prevent shrinking wider widgets (including Xiaomi HyperOS / MIUI and Samsung One UI) offer a true one-cell toggle styled with your active app or subscription theme, plus a dedicated one-tap pin shortcut in Settings.
+
+### Windows x64 (`v1.1.5`)
+- **Unified Version Parity:** Rebuilt with Xray-core `v26.12.31` to keep Windows and Android release versioning aligned.
+
+#### Checksums (SHA-256)
+```text
+be6640aca8221b5bff57501c9158d22caf4e0e4b1ff051488d4e4184c14964d2  Rift_1.1.5_x64-setup.exe
+3ce3f5ee4687b77a14fda6c339a3cc9e452a2470ccce4438c2fe084aa290daea  Rift_1.1.5_x64-portable.zip
+f2a5501b2bb432bf4878e5b0814b1a1cacdc7bb34a90b04d6f5d2a33a6bc584e  Rift_1.1.5_android-universal.apk
+eaa0b384928e63b78155b2b2c1eb4f38f31412232c60727fcf666aa95d41f6ff  Rift_1.1.5_android-arm64-v8a.apk
+5ef69e1414cb0040338e373704a9866fdce230c5d33b18ce67248d534d280f72  Rift_1.1.5_android-armeabi-v7a.apk
+aa125617fbd399f290da9ca089a190fd17fe17e768d9d407f6e51c07eb276ef2  Rift_1.1.5_android-x86_64.apk
+```
+
+---
+
 ## [1.1.4] — 2027-01-02
 
 ### Windows x64 & Android (`v1.1.4`)
