@@ -2,6 +2,27 @@
 
 All notable changes to **Rift** are documented in this file.
 
+## [1.1.4] — 2027-01-02
+
+### Windows x64 & Android (`v1.1.4`)
+- **Xray-core `v26.12.31`:** Upgraded the embedded Xray engine to `v26.12.31` with upstream stability, transport (HTTP/2, WebSocket, gRPC, WireGuard/MASQUE), and routing improvements.
+- **XDRIVE Unified Endpoints & Database Backends:** Full support for Xray `v26.12.31` XDRIVE unified `endpoint` syntax and database transports (`PostgreSQL`, `MySQL`, `Redis`), with automatic backwards-compatible migration for existing S3 XDRIVE subscriptions and automatic TUN route exclusion for carrier endpoints.
+
+### Android (`v1.1.4`)
+- **1×1 Mini Home Screen Widget:** The Rift home screen widget can now be resized all the way down to `1×1`, switching cleanly into a minimalist centered one-tap power button styled with your active app or subscription theme.
+
+#### Checksums (SHA-256)
+```text
+0301bd98e37689489d0121f25f14a3943c5fafc6bd65e9a93fc9f6c5e8b0e1a1  Rift_1.1.4_x64-setup.exe
+8b3343836e3244bbd92401c3c7b6897cb9d2c74421fc1a5f282fb0a95d7f0dfd  Rift_1.1.4_x64-portable.zip
+920a587a80bd70e2d889f489cb4f6a15499e8a5eca9d2d2363598b76610f0bda  Rift_1.1.4_android-universal.apk
+483bab80430c96ec81b7e77fd5ceb5441851e80ad1cf94b85d5009c1b1288e18  Rift_1.1.4_android-arm64-v8a.apk
+9ffea56d735f0528b777064b2e0da2e73efff80d7f307850e65dba464a1a459c  Rift_1.1.4_android-armeabi-v7a.apk
+3e92e8cea8e4472faff040dfd4e5e2e0c934114b4ec22bc401e41cd7ee83824c  Rift_1.1.4_android-x86_64.apk
+```
+
+---
+
 ## [1.1.3] — 2027-01-02
 
 ### Windows x64 & Android (`v1.1.3`)
